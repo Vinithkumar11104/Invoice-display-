@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Invoice Table</title>
+  <style>
+    table {
+      border-collapse: collapse;
+      margin: auto;
+    }
+    th, td {
+      border: 1px solid #000;
+      padding: 5px;
+      text-align: left;
+    }
+  </style>
+</head>
+<body>
+  <table>
+    <tr>
+      <td colspan="2">Invoice #: 54434</td>
+      <td colspan="2" style="text-align:right;">May 2025</td>
+    </tr>
+    <tr>
+      <td colspan="2"><strong>Pay To :</strong><br>ABC Company<br>Delhi</td>
+      <td colspan="2"><strong>Customer :</strong><br>Ajay Kumar<br>Chennai</td>
+    </tr>
+    <tr>
+      <th>Name/Desc</th>
+      <th>Quantity</th>
+      <th>Per Price</th>
+      <th>Cost</th>
+    </tr>
+    <tr>
+      <td>Pen</td>
+      <td>20</td>
+      <td>25</td>
+      <td>500</td>
+    </tr>
+    <tr>
+      <td>Pencil</td>
+      <td>10</td>
+      <td>15</td>
+      <td>150</td>
+    </tr>
+    <tr>
+      <td colspan="3" style="text-align:right;"><strong>Sub Total</strong></td>
+      <td>650</td>
+    </tr>
+    <tr>
+      <td colspan="2" style="text-align:right;">Tax</td>
+      <td>10%</td>
+      <td>65</td>
+    </tr>
+    <tr>
+      <td colspan="3" style="text-align:right;"><strong>Grand Total</strong></td>
+      <td><strong>Rs. 715/-</strong></td>
+    </tr>
+  </table>
+</body>
+        </html>
